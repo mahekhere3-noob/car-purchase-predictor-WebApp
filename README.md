@@ -1,4 +1,4 @@
-# Car Purchase Predictor 🚗
+# Car Purchase Predictor Web App 🚗
 
 A **Decision Tree Classifier** that predicts whether a customer is likely to purchase a car, based on their demographic and financial profile. Built with `pandas` and `scikit-learn`, with an interactive **Streamlit web interface**.
 
